@@ -1,0 +1,174 @@
+<!-- ================= CERTIFICADO.HTML COMPLETO ================= -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Certificado EcoEduca</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+
+      font-family:Arial, sans-serif;
+
+      background:#f4f4f4;
+
+      display:flex;
+
+      justify-content:center;
+
+      align-items:center;
+
+      min-height:100vh;
+
+      padding:30px;
+    }
+
+    .certificado{
+
+      width:900px;
+
+      background:white;
+
+      padding:60px;
+
+      border:12px solid #2e8b57;
+
+      text-align:center;
+
+      box-shadow:0 10px 30px rgba(0,0,0,0.3);
+
+      border-radius:20px;
+    }
+
+    h1{
+
+      color:#2e8b57;
+
+      font-size:60px;
+
+      margin-bottom:40px;
+    }
+
+    h2{
+
+      font-size:45px;
+
+      margin:30px 0;
+    }
+
+    p{
+
+      font-size:28px;
+
+      margin:20px 0;
+    }
+
+    .assinatura{
+
+      margin-top:60px;
+
+      font-size:22px;
+
+      color:#333;
+    }
+
+    @media(max-width:768px){
+
+      .certificado{
+
+        width:100%;
+
+        padding:30px;
+      }
+
+      h1{
+
+        font-size:40px;
+      }
+
+      h2{
+
+        font-size:32px;
+      }
+
+      p{
+
+        font-size:22px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="certificado">
+
+    <h1>
+      🏅 Certificado EcoEduca
+    </h1>
+
+    <p>
+      Certificamos que
+    </p>
+
+    <h2 id="nomeAluno">
+      Aluno
+    </h2>
+
+    <p>
+      concluiu o Quiz Ambiental
+      com excelência 🌱
+    </p>
+
+    <p id="pontuacaoAluno">
+      Pontuação: 0/10
+    </p>
+
+    <p>
+      Educação ambiental transforma o mundo 🌍
+    </p>
+
+    <div class="assinatura">
+
+      EcoEduca - Plataforma Ambiental
+
+    </div>
+
+  </div>
+
+  <script>
+
+    const nome =
+    localStorage.getItem("nome") || "Aluno";
+
+    const pontos =
+    localStorage.getItem("pontuacao") || 0;
+
+    document.getElementById("nomeAluno")
+    .innerText = nome;
+
+    document.getElementById("pontuacaoAluno")
+    .innerText =
+    "Pontuação: " + pontos + "/10";
+
+  </script>
+
+</body>
+</html>
